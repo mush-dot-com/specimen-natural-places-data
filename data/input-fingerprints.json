@@ -1,0 +1,10 @@
+{
+  "v1-index.tsv.gz": {
+    "bytes": 7425506,
+    "sha256": "f04455a255c4d98c180ce9f21a5ce36b2e61efb8761dade981fc51171b52bf6b"
+  },
+  "allCountries.zip": {
+    "bytes": 422618878,
+    "sha256": "0de1a6c91442ee04b9fc2625523a2cab1cea02a41ba639871e850215f69d0c12"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.2.0",
+  "dataVersion": "world-names-addon-v2",
+  "mode": "addon",
+  "editionNote": "388,068 rows are the additive delta after excluding v1 world-place-index.tsv.gz IDs (not bundled). A standalone rebuild produces a distinct version and row count.",
+  "selectionRule": "(alias_comma_count DESC, alias_bytes_length DESC, geonames_id ASC)",
+  "tieBreaker": "smallest numeric geonames_id",
+  "maxPerBucket": 420,
+  "coordinatesIncluded": false,
+  "boundariesIncluded": false,
+  "inputs": {
+    "v1-index.tsv.gz": {
+      "bytes": 7425506,
+      "sha256": "f04455a255c4d98c180ce9f21a5ce36b2e61efb8761dade981fc51171b52bf6b"
+    },
+    "allCountries.zip": {
+      "bytes": 422618878,
+      "sha256": "0de1a6c91442ee04b9fc2625523a2cab1cea02a41ba639871e850215f69d0c12"
+    }
+  },
+  "outputs": {
+    "natural-places-addon.tsv.gz": {
+      "rows": 388068,
+      "distinctCountryCodes": 235,
+      "featureCodes": 29,
+      "bytes": 5964484,
+      "sha256": "7527dbd401bda0d94be20c3c2a4bc1d458f9eef8edb10cc514c3d8f943424f84"
+    },
+    "natural-places-coverage.tsv": {
+      "bytes": 35050,
+      "sha256": "847761672aee2efe4f8342a0287b39605ad6e52ac7adba6632f0ddf9c2969651"
+    }
+  },
+  "license": "CC BY 4.0 (GeoNames)",
+  "sourceUrl": "https://www.geonames.org/export/",
+  "requiredAttribution": "GeoNames (https://www.geonames.org/export/), CC BY 4.0 — v1 IDs excluded, capped at 420 per (country_code, feature_code), coordinates removed."
+}

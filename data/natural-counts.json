@@ -1,0 +1,7 @@
+{
+  "new_place_rows": 388068,
+  "distinct_upstream_code_values": 235,
+  "feature_codes": 29,
+  "max_per_bucket": 420,
+  "upstream_pool_after_v1_exclusions": 3224461
+}

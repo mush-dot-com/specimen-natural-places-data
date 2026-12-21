@@ -1,0 +1,44 @@
+{
+  "name": "specimen-natural-places-data",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "files": [
+    "dist",
+    "dist-node",
+    "data",
+    "README.md",
+    "THIRD-PARTY-LICENSES.md",
+    "DATA-SOURCES-AND-LICENSES.md",
+    "CHANGELOG.md"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist-node/src-node/index.d.ts",
+      "import": "./dist-node/src-node/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-tests/tests/natural-places-data.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  },
+  "repository": "https://github.com/mush-dot-com/specimen-natural-places-data",
+  "homepage": "https://mush-dot-com.github.io/specimen-natural-places-data/",
+  "description": "Explore 388,068 GeoNames natural feature records across 235 country and region codes. Stream a coordinate-free TSV in Node.js.",
+  "license": "SEE LICENSE IN LICENSE"
+}
