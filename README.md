@@ -2,7 +2,7 @@
 
 Explore 388,068 GeoNames natural feature records across 235 country and region codes. Stream a coordinate-free TSV in Node.js.
 
-**[Try it in your browser](https://mush-dot-com.github.io/specimen-natural-places-data/)** · [All 7 tools / 用途別一覧](#biolabeler-tools) · [Download v0.2.0](https://github.com/mush-dot-com/specimen-natural-places-data/releases/tag/v0.2.0) · [Related project](https://github.com/mush-dot-com/specimen-field-label-kit)
+**[Try it in your browser](https://mush-dot-com.github.io/specimen-natural-places-data/)** · [All 7 tools / 用途別一覧](#biolabeler-tools) · [Download v0.2.1](https://github.com/mush-dot-com/specimen-natural-places-data/releases/tag/v0.2.1) · [Related project](https://github.com/mush-dot-com/specimen-field-label-kit)
 
 Enter JP to see coverage by feature code. Download the package to work with individual names.<br>
 「JP」で日本の地物種別ごとの件数を表示します。個別の地名は配布データに含まれます。
@@ -12,7 +12,7 @@ Enter JP to see coverage by feature code. Download the package to work with indi
 [Open the runnable example / 実行用サンプル](examples/quickstart.mjs)
 
 ```sh
-npm install https://github.com/mush-dot-com/specimen-natural-places-data/releases/download/v0.2.0/specimen-natural-places-data-0.2.0.tgz
+npm install https://github.com/mush-dot-com/specimen-natural-places-data/releases/download/v0.2.1/specimen-natural-places-data-0.2.1.tgz
 ```
 
 Save as `example.mjs` and run `node example.mjs` after installing in an empty project.<br>
